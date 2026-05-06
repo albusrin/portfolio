@@ -11,7 +11,7 @@ export default function About() {
 
         <div className="space-y-4 text-gray-600 leading-relaxed">
           <p>
-            I am a ROTC Cadet Officer (S1), responsible for personnel and
+            I am the Corps Commander 632nd NROTCU, responsible for personnel and
             organizational systems.
           </p>
 
@@ -20,8 +20,7 @@ export default function About() {
           </p>
 
           <p>
-            My goal is to become a full-stack systems builder combining leadership
-            and engineering.
+           My direction is to become a systems builder — combining leadership, software engineering, and real-world operational thinking.
           </p>
         </div>
 

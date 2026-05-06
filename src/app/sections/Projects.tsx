@@ -16,9 +16,7 @@ export default function Projects() {
             </h3>
 
             <p className="mt-3 text-gray-600 text-sm leading-relaxed">
-            A centralized command and personnel management system designed to replace
-            manual reporting and fragmented communication inside ROTC operations.
-            </p>
+           A real operational system built to replace manual ROTC reporting and fragmented communication with a centralized digital command structure.</p>
 
             <div className="mt-4 space-y-2 text-sm text-gray-600">
             <p>
