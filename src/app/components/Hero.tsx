@@ -2,7 +2,7 @@ import Container from "./Container";
 
 export default function Hero() {
   return (
-    <section className="flex flex-col items-center justify-center text-center min-h-[80vh]">
+    <section id="home" className="flex flex-col items-center justify-center text-center min-h-[80vh]">
       <Container>
         <h1 className="text-4xl md:text-6xl font-bold text-gray-900">
           Hi, I’m [Your Name]

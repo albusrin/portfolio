@@ -6,11 +6,17 @@ export default function Navbar() {
         MyPortfolio
       </div>
 
-      <div className="flex gap-6 text-sm text-gray-600">
-        <a href="#home" className="hover:text-black">Home</a>
-        <a href="#projects" className="hover:text-black">Projects</a>
-        <a href="#about" className="hover:text-black">About</a>
-      </div>
+     <div className="flex gap-6 text-sm text-gray-600">
+    <a href="#home" className="hover:text-black transition">
+        Home
+    </a>
+    <a href="#projects" className="hover:text-black transition">
+        Projects
+    </a>
+    <a href="#about" className="hover:text-black transition">
+        About
+    </a>
+    </div>
 
     </nav>
   );
