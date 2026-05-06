@@ -2,7 +2,7 @@ import Container from "../components/Container";
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20">
+    <section id="projects" className="py-24">
       <Container>
 
         <h2 className="text-3xl font-bold text-gray-900 mb-10">
