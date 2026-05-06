@@ -11,19 +11,31 @@ export default function Projects() {
 
         <div className="grid md:grid-cols-2 gap-6">
           {/* ROTC Command System */}
-          <div className="border border-gray-200 rounded-xl p-6 hover:shadow-md transition">
-            <h3 className="text-xl font-semibold text-gray-900">
-              ROTC Command System
+       <h3 className="text-xl font-semibold text-gray-900">
+            ROTC Command System
             </h3>
 
-            <p className="mt-2 text-gray-600 text-sm">
-              A Firebase-powered command and reporting system for ROTC operations.
+            <p className="mt-3 text-gray-600 text-sm leading-relaxed">
+            A centralized command and personnel management system designed to replace
+            manual reporting and fragmented communication inside ROTC operations.
             </p>
 
-            <div className="mt-4 text-xs text-gray-500">
-              React • Firebase • Firestore
+            <div className="mt-4 space-y-2 text-sm text-gray-600">
+            <p>
+                <span className="font-semibold text-gray-800">Problem:</span> Manual coordination,
+                slow reporting, and lack of centralized structure.
+            </p>
+
+            <p>
+                <span className="font-semibold text-gray-800">Solution:</span> Built a Firebase-powered
+                system with role-based access, real-time updates, and structured command flow.
+            </p>
+
+            <p>
+                <span className="font-semibold text-gray-800">Stack:</span> React, Firebase,
+                Firestore, Role-based Auth
+            </p>
             </div>
-          </div>
 
           <div className="border border-gray-200 rounded-xl p-6 opacity-70">
             More Projects Coming Soon
